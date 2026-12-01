@@ -1,266 +1,266 @@
 ﻿#EXTM3U x-tvg-url="https://www.free-epg.de/api/epg/co.xml.gz"
 
-@{value=#EXTINF:-1 tvg-id="Cablenoticias.co@SD" tvg-logo="https://i.imgur.com/FfhOGR9.png" group-title="Colombia - Verificado",Cablenoticias (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=3264}
+#EXTINF:-1 tvg-id="Cablenoticias.co@SD" tvg-logo="https://i.imgur.com/FfhOGR9.png" group-title="Colombia - Verificado",Cablenoticias (1080p)
 http://181.78.211.244:8005/play/a09u/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="Canal1.co@SD" tvg-logo="https://i.imgur.com/YFywPLC.png" group-title="Colombia - Verificado",Canal 1 (Colombia) (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=3346}
+#EXTINF:-1 tvg-id="Canal1.co@SD" tvg-logo="https://i.imgur.com/YFywPLC.png" group-title="Colombia - Verificado",Canal 1 (Colombia) (1080p)
 http://190.109.2.92:8000/play/a010/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="BethelColombia.co@SD" tvg-logo="https://i.imgur.com/BYdMsLL.png" group-title="Colombia - Verificado",Bethel Colombia (720p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=2651}
+#EXTINF:-1 tvg-id="BethelColombia.co@SD" tvg-logo="https://i.imgur.com/BYdMsLL.png" group-title="Colombia - Verificado",Bethel Colombia (720p)
 http://138.121.15.230:9002/BETHEL/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="Canal8Sincelejo.co@SD" tvg-logo="https://i.imgur.com/6lAA8lL.png" group-title="Colombia - Verificado",Canal 8 Sincelejo (720p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=3469}
+#EXTINF:-1 tvg-id="Canal8Sincelejo.co@SD" tvg-logo="https://i.imgur.com/6lAA8lL.png" group-title="Colombia - Verificado",Canal 8 Sincelejo (720p)
 http://181.78.21.38:8000/play/a0df/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="CanalCapital.co@SD" tvg-logo="https://i.imgur.com/zAYtbYi.png" group-title="Colombia - Verificado",Canal Capital (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=3663}
+#EXTINF:-1 tvg-id="CanalCapital.co@SD" tvg-logo="https://i.imgur.com/zAYtbYi.png" group-title="Colombia - Verificado",Canal Capital (1080p)
 http://138.121.15.230:9002/CANAL-CAPITAL/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="CanalCongreso.co@SD" tvg-logo="https://i.imgur.com/erJDwtY.jpeg" group-title="Colombia - Verificado",Canal Congreso (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=3677}
+#EXTINF:-1 tvg-id="CanalCongreso.co@SD" tvg-logo="https://i.imgur.com/erJDwtY.jpeg" group-title="Colombia - Verificado",Canal Congreso (1080p)
 http://138.121.15.230:9002/CANAL-CONGRESO/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="CanalDos.co@SD" tvg-logo="https://i.imgur.com/BYsyNHZ.jpg" group-title="Colombia - Verificado",Canal Dos (720p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=3699}
+#EXTINF:-1 tvg-id="CanalDos.co@SD" tvg-logo="https://i.imgur.com/BYsyNHZ.jpg" group-title="Colombia - Verificado",Canal Dos (720p)
 http://131.221.41.94/hls/canal2.m3u8
 
-@{value=#EXTINF:-1 tvg-id="CanalRCN.co@SD" tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="Colombia - Verificado",Canal RCN (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=3788}
+#EXTINF:-1 tvg-id="CanalRCN.co@SD" tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="Colombia - Verificado",Canal RCN (1080p)
 http://38.134.250.110:8000/play/a00i/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="ANCTelevision.co@SD" tvg-logo="https://i.imgur.com/xjTU14t.jpg" group-title="Colombia - Verificado",ANC Television (720p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=1373}
+#EXTINF:-1 tvg-id="ANCTelevision.co@SD" tvg-logo="https://i.imgur.com/xjTU14t.jpg" group-title="Colombia - Verificado",ANC Television (720p)
 https://live.amelbatv.co:81/anctvlive/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="CaliTV.co@SD" tvg-logo="https://i.imgur.com/2312Luq.png" group-title="Colombia - Verificado",CaliTV (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=3302}
+#EXTINF:-1 tvg-id="CaliTV.co@SD" tvg-logo="https://i.imgur.com/2312Luq.png" group-title="Colombia - Verificado",CaliTV (1080p)
 https://tdcdigital-streams.github.io/iptv/CaliTV.m3u8
 
-@{value=#EXTINF:-1 tvg-id="BendicionChannel.co@HD" tvg-logo="https://i.imgur.com/yKzV7m7.png" group-title="Colombia - Verificado",Bendicion Channel (720p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=2583}
+#EXTINF:-1 tvg-id="BendicionChannel.co@HD" tvg-logo="https://i.imgur.com/yKzV7m7.png" group-title="Colombia - Verificado",Bendicion Channel (720p)
 https://s.emisoras.tv:8081/bendicionchannel/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="BluRadio.co@SD" tvg-logo="https://i.imgur.com/w2t8CGT.png" group-title="Colombia - Verificado",Blu Radio (720p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=2879}
+#EXTINF:-1 tvg-id="BluRadio.co@SD" tvg-logo="https://i.imgur.com/w2t8CGT.png" group-title="Colombia - Verificado",Blu Radio (720p)
 https://mdstrm.com/live-stream-playlist/58d1921a72e2b22e2905e493.m3u8
 
-@{value=#EXTINF:-1 tvg-id="BuenisimaRadioTV.co@SD" tvg-logo="https://i.imgur.com/URKDlOZ.png" group-title="Colombia - Verificado",Buenisima Radio TV; PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=3190}
+#EXTINF:-1 tvg-id="BuenisimaRadioTV.co@SD" tvg-logo="https://i.imgur.com/URKDlOZ.png" group-title="Colombia - Verificado",Buenisima Radio TV
 https://canal.mediaserver.com.co/live/buenisimatv.m3u8
 
-@{value=#EXTINF:-1 tvg-id="CaracolHD2.co@SD" tvg-logo="https://i.imgur.com/Fww94l9.png" group-title="Colombia - Verificado",Caracol HD2 (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=3957}
+#EXTINF:-1 tvg-id="CaracolHD2.co@SD" tvg-logo="https://i.imgur.com/Fww94l9.png" group-title="Colombia - Verificado",Caracol HD2 (1080p)
 http://181.78.14.26:4000/play/a00d/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="AupurTelevision.co@SD" tvg-logo="https://i.imgur.com/FTv7zpJ.jpeg" group-title="Colombia - Verificado",Aupur Television (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=1935}
+#EXTINF:-1 tvg-id="AupurTelevision.co@SD" tvg-logo="https://i.imgur.com/FTv7zpJ.jpeg" group-title="Colombia - Verificado",Aupur Television (1080p)
 https://canal.aupurtv.co/live/stream/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="BUMTelevision.co@SD" tvg-logo="https://i.imgur.com/I0eGYI0.png" group-title="Colombia - Verificado",BUM Television (720p) [Not 24/7]; PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=3209}
+#EXTINF:-1 tvg-id="BUMTelevision.co@SD" tvg-logo="https://i.imgur.com/I0eGYI0.png" group-title="Colombia - Verificado",BUM Television (720p) [Not 24/7]
 https://movil.ejeserver.com/live/visiondorada.m3u8
 
-@{value=#EXTINF:-1 tvg-id="AvivamientoTV.co@SD" tvg-logo="https://i.imgur.com/ydoBp3b.png" group-title="Colombia - Verificado",Avivamiento TV (1080p) [Not 24/7]; PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=1985}
+#EXTINF:-1 tvg-id="AvivamientoTV.co@SD" tvg-logo="https://i.imgur.com/ydoBp3b.png" group-title="Colombia - Verificado",Avivamiento TV (1080p) [Not 24/7]
 https://s1.abntelevision.com/avivamientoabr/stream/avivamientohd/avivamientohd/playlist.m3u8
 
-@{value=#EXTINF:-1 tvg-id="Canal2AlpavisionNeiva.co@SD" tvg-logo="https://i.imgur.com/Yv8XIGW.png" group-title="Colombia - Verificado",Canal 2 Alpavision Neiva (720p) [Not 24/7]; PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=3356}
+#EXTINF:-1 tvg-id="Canal2AlpavisionNeiva.co@SD" tvg-logo="https://i.imgur.com/Yv8XIGW.png" group-title="Colombia - Verificado",Canal 2 Alpavision Neiva (720p) [Not 24/7]
 https://stmv1.voxtvhd.com.br/alpavision/alpavision/playlist.m3u8
 
-@{value=#EXTINF:-1 tvg-id="Canal8TVPlus.co@SD" tvg-logo="https://i.imgur.com/peOIG1F.png" group-title="Colombia - Verificado",Canal 8 TV+ (720p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=3471}
+#EXTINF:-1 tvg-id="Canal8TVPlus.co@SD" tvg-logo="https://i.imgur.com/peOIG1F.png" group-title="Colombia - Verificado",Canal 8 TV+ (720p)
 https://movil.ejeserver.com/live/canal8tv.m3u8
 
-@{value=#EXTINF:-1 tvg-id="CitytvBogota.co@SD" tvg-logo="https://i.imgur.com/h7K9EW9.png" group-title="Colombia - Verificado",Citytv Bogota (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=4879}
+#EXTINF:-1 tvg-id="CitytvBogota.co@SD" tvg-logo="https://i.imgur.com/h7K9EW9.png" group-title="Colombia - Verificado",Citytv Bogota (1080p)
 http://138.121.15.230:9002/CITY-TV/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="CanalMasTelevision.co@SD" tvg-logo="https://i.imgur.com/ODMa27W.jpg" group-title="Colombia - Verificado",Canal Mas Television (720p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=3748}
+#EXTINF:-1 tvg-id="CanalMasTelevision.co@SD" tvg-logo="https://i.imgur.com/ODMa27W.jpg" group-title="Colombia - Verificado",Canal Mas Television (720p)
 https://movil.ejeserver.com/live/teledoradahd.m3u8
 
-@{value=#EXTINF:-1 tvg-id="CanalOracionConSon.co@SD" tvg-logo="https://i.imgur.com/rfnFqU3.png" group-title="Colombia - Verificado",Canal Oracion Con Son (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=3769}
+#EXTINF:-1 tvg-id="CanalOracionConSon.co@SD" tvg-logo="https://i.imgur.com/rfnFqU3.png" group-title="Colombia - Verificado",Canal Oracion Con Son (1080p)
 https://canal.mediaserver.com.co/live/oracionconson.m3u8
 
-@{value=#EXTINF:-1 tvg-id="CanalCineDios.co@SD" tvg-logo="https://i.imgur.com/S4xqZgV.png" group-title="Colombia - Verificado",Canal Cine Dios; PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=3675}
+#EXTINF:-1 tvg-id="CanalCineDios.co@SD" tvg-logo="https://i.imgur.com/S4xqZgV.png" group-title="Colombia - Verificado",Canal Cine Dios
 https://canal.mediaserver.com.co/live/cinedios.m3u8
 
-@{value=#EXTINF:-1 tvg-id="CanalTelesantiago.co@SD" tvg-logo="https://i.imgur.com/DmkH5p8.jpg" group-title="Colombia - Verificado",Canal Telesantiago (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=3826}
+#EXTINF:-1 tvg-id="CanalTelesantiago.co@SD" tvg-logo="https://i.imgur.com/DmkH5p8.jpg" group-title="Colombia - Verificado",Canal Telesantiago (1080p)
 https://stream.canaltelesantiago.com:8000/play/TELESANTIAGO/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="CaracolInternacional.co@SD" tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="Colombia - Verificado",Caracol Internacional (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=3959}
+#EXTINF:-1 tvg-id="CaracolInternacional.co@SD" tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="Colombia - Verificado",Caracol Internacional (1080p)
 http://45.5.117.57:8200/play/a0e9/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="CanalTV3.co@SD" tvg-logo="https://i.imgur.com/pyeBDpg.jpeg" group-title="Colombia - Verificado",Canal TV3 (720p) [Not 24/7]; PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=3838}
+#EXTINF:-1 tvg-id="CanalTV3.co@SD" tvg-logo="https://i.imgur.com/pyeBDpg.jpeg" group-title="Colombia - Verificado",Canal TV3 (720p) [Not 24/7]
 https://streaming.telenetdigital.net.co:8086/canal3tv/stream.m3u8
 
-@{value=#EXTINF:-1 tvg-id="CanalCHD.co@SD" tvg-logo="https://i.imgur.com/cNv1MPs.jpeg" group-title="Colombia - Verificado",Canal CHD; PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=3671}
+#EXTINF:-1 tvg-id="CanalCHD.co@SD" tvg-logo="https://i.imgur.com/cNv1MPs.jpeg" group-title="Colombia - Verificado",Canal CHD
 https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="CanalTelefamilia.co@SD" tvg-logo="https://i.imgur.com/D1s1Q3k.png" group-title="Colombia - Verificado",Canal Telefamilia (360p) [Not 24/7]; PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=3824}
+#EXTINF:-1 tvg-id="CanalTelefamilia.co@SD" tvg-logo="https://i.imgur.com/D1s1Q3k.png" group-title="Colombia - Verificado",Canal Telefamilia (360p) [Not 24/7]
 https://stmv2.voxtvhd.com.br/telefamilia/telefamilia/playlist.m3u8
 
-@{value=#EXTINF:-1 tvg-id="ElMundodelCampo.co@SD" tvg-logo="https://i.imgur.com/xG2apUG.jpeg" group-title="Colombia - Verificado",El Mundo del Campo (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=6606}
+#EXTINF:-1 tvg-id="ElMundodelCampo.co@SD" tvg-logo="https://i.imgur.com/xG2apUG.jpeg" group-title="Colombia - Verificado",El Mundo del Campo (1080p)
 http://181.78.21.38:8000/play/a040/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="HogarTV.co@SD" tvg-logo="https://i.imgur.com/zqovMhf.png" group-title="Colombia - Verificado",Hogar TV (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=8877}
+#EXTINF:-1 tvg-id="HogarTV.co@SD" tvg-logo="https://i.imgur.com/zqovMhf.png" group-title="Colombia - Verificado",Hogar TV (1080p)
 http://181.78.211.244:8005/play/a06w/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="Eureka.co@SD" tvg-logo="https://i.imgur.com/WgnZPol.png" group-title="Colombia - Verificado",Eureka (1080p) [Geo-blocked]; PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=7025}
+#EXTINF:-1 tvg-id="Eureka.co@SD" tvg-logo="https://i.imgur.com/WgnZPol.png" group-title="Colombia - Verificado",Eureka (1080p) [Geo-blocked]
 https://mdstrm.com/live-stream-playlist/6952e02d19eabace52e2885f.m3u8
 
-@{value=#EXTINF:-1 tvg-id="CNCBugavision.co@SD" tvg-logo="https://i.imgur.com/zJAwnvd.png" group-title="Colombia - Verificado",CNC Bugavision (720p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=5023}
+#EXTINF:-1 tvg-id="CNCBugavision.co@SD" tvg-logo="https://i.imgur.com/zJAwnvd.png" group-title="Colombia - Verificado",CNC Bugavision (720p)
 https://movil.ejeserver.com/live/cncbuga.m3u8
 
-@{value=#EXTINF:-1 tvg-id="CNCTulua.co@SD" tvg-logo="https://i.imgur.com/NCzpcqm.png" group-title="Colombia - Verificado",CNC Tulua (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=5031}
+#EXTINF:-1 tvg-id="CNCTulua.co@SD" tvg-logo="https://i.imgur.com/NCzpcqm.png" group-title="Colombia - Verificado",CNC Tulua (1080p)
 https://live.amelbatv.co:81/cnctulualive/index.fmp4.m3u8
 
-@{value=#EXTINF:-1 tvg-id="CNCSantanderdeQuilichao.co@SD" tvg-logo="https://i.imgur.com/LNl2o9q.jpg" group-title="Colombia - Verificado",CNC Santander de Quilichao (480p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=5029}
+#EXTINF:-1 tvg-id="CNCSantanderdeQuilichao.co@SD" tvg-logo="https://i.imgur.com/LNl2o9q.jpg" group-title="Colombia - Verificado",CNC Santander de Quilichao (480p)
 https://movil.ejeserver.com/live/cncsantander.m3u8
 
-@{value=#EXTINF:-1 tvg-id="CanicaTV.co@SD" tvg-logo="https://i.imgur.com/RuQDwTt.jpeg" group-title="Colombia - Verificado",Canica TV (240p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=3919}
+#EXTINF:-1 tvg-id="CanicaTV.co@SD" tvg-logo="https://i.imgur.com/RuQDwTt.jpeg" group-title="Colombia - Verificado",Canica TV (240p)
 https://stmv4.voxtvhd.com.br/canicatv/canicatv/playlist.m3u8
 
-@{value=#EXTINF:-1 tvg-id="Canal9Cosespu.co@SD" tvg-logo="https://i.imgur.com/w5e1d8k.png" group-title="Colombia - Verificado",Canal 9 Cosespu; PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=3480}
+#EXTINF:-1 tvg-id="Canal9Cosespu.co@SD" tvg-logo="https://i.imgur.com/w5e1d8k.png" group-title="Colombia - Verificado",Canal 9 Cosespu
 https://video2.lhdserver.es/canal9cosespu/live.m3u8
 
-@{value=#EXTINF:-1 tvg-id="CMBTelevision.co@SD" tvg-logo="https://i.imgur.com/akGKPsk.png" group-title="Colombia - Verificado",CMB Television (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=4973}
+#EXTINF:-1 tvg-id="CMBTelevision.co@SD" tvg-logo="https://i.imgur.com/akGKPsk.png" group-title="Colombia - Verificado",CMB Television (1080p)
 https://cdn1.cmbcolombia.tv/bethesda/video.m3u8
 
-@{value=#EXTINF:-1 tvg-id="MarsellaTV.co@SD" tvg-logo="https://i.imgur.com/wwYOa00.png" group-title="Colombia - Verificado",Marsella TV; PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=11396}
+#EXTINF:-1 tvg-id="MarsellaTV.co@SD" tvg-logo="https://i.imgur.com/wwYOa00.png" group-title="Colombia - Verificado",Marsella TV
 https://stmv2.voxtvhd.com.br/marsella/marsella/playlist.m3u8
 
-@{value=#EXTINF:-1 tvg-id="KaluTV.co@SD" tvg-logo="https://i.imgur.com/MO4w3OT.jpeg" group-title="Colombia - Verificado",Kalu TV (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=9963}
+#EXTINF:-1 tvg-id="KaluTV.co@SD" tvg-logo="https://i.imgur.com/MO4w3OT.jpeg" group-title="Colombia - Verificado",Kalu TV (1080p)
 https://tv.kaludecolombia.com/memfs/d71c0104-4752-4690-bdbf-19aa849da6c4.m3u8
 
-@{value=#EXTINF:-1 tvg-id="Eduvision.co@SD" tvg-logo="https://i.imgur.com/ppBdqel.png" group-title="Colombia - Verificado",Eduvision (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=6552}
+#EXTINF:-1 tvg-id="Eduvision.co@SD" tvg-logo="https://i.imgur.com/ppBdqel.png" group-title="Colombia - Verificado",Eduvision (1080p)
 https://stmv3.voxtvhd.com.br/conex2/conex2/playlist.m3u8
 
-@{value=#EXTINF:-1 tvg-id="LaMoradaRadioTV.co@SD" tvg-logo="https://i.imgur.com/E3wDEX5.png" group-title="Colombia - Verificado",La Morada Radio TV (720p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=10570}
+#EXTINF:-1 tvg-id="LaMoradaRadioTV.co@SD" tvg-logo="https://i.imgur.com/E3wDEX5.png" group-title="Colombia - Verificado",La Morada Radio TV (720p)
 https://movil.ejeserver.com/live/lamoradatv.m3u8
 
-@{value=#EXTINF:-1 tvg-id="Cristovision.co@SD" tvg-logo="https://i.imgur.com/XIhCUY9.png" group-title="Colombia - Verificado",Cristovision (720p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=5352}
+#EXTINF:-1 tvg-id="Cristovision.co@SD" tvg-logo="https://i.imgur.com/XIhCUY9.png" group-title="Colombia - Verificado",Cristovision (720p)
 https://5fc584f3f19c9.streamlock.net/cristovision/videocristovision/playlist.m3u8
 
-@{value=#EXTINF:-1 tvg-id="FiestaTV.co@SD" tvg-logo="https://i.imgur.com/42wImV2.png" group-title="Colombia - Verificado",Fiesta TV; PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=7392}
+#EXTINF:-1 tvg-id="FiestaTV.co@SD" tvg-logo="https://i.imgur.com/42wImV2.png" group-title="Colombia - Verificado",Fiesta TV
 https://panelvideo1.intermediahost.co:3286/live/ruzfpkqklive.m3u8
 
-@{value=#EXTINF:-1 tvg-id="FrecuenciaFTV.co@SD" tvg-logo="https://i.imgur.com/Cw5k96N.png" group-title="Colombia - Verificado",Frecuencia F TV (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=7813}
+#EXTINF:-1 tvg-id="FrecuenciaFTV.co@SD" tvg-logo="https://i.imgur.com/Cw5k96N.png" group-title="Colombia - Verificado",Frecuencia F TV (1080p)
 https://tv.frecuenciaf.com/live/envivo_1080p4000kbs/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="MasNorteTV.co@SD" tvg-logo="https://i.imgur.com/NmsWlj6.jpeg" group-title="Colombia - Verificado",Mas Norte TV [Not 24/7]; PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=11408}
+#EXTINF:-1 tvg-id="MasNorteTV.co@SD" tvg-logo="https://i.imgur.com/NmsWlj6.jpeg" group-title="Colombia - Verificado",Mas Norte TV [Not 24/7]
 https://live.arnoproducciones.com/hls/norte.m3u8
 
-@{value=#EXTINF:-1 tvg-id="MasMusicaFM.co@SD" tvg-logo="https://i.imgur.com/tCg7owd.png" group-title="Colombia - Verificado",MasMusica FM (720p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=11424}
+#EXTINF:-1 tvg-id="MasMusicaFM.co@SD" tvg-logo="https://i.imgur.com/tCg7owd.png" group-title="Colombia - Verificado",MasMusica FM (720p)
 https://movil.ejeserver.com/live/masmusica.m3u8
 
-@{value=#EXTINF:-1 tvg-id="CNCPereira.co@SD" tvg-logo="https://i.imgur.com/5vJ0aXH.png" group-title="Colombia - Verificado",CNC Pereira (720p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=5027}
+#EXTINF:-1 tvg-id="CNCPereira.co@SD" tvg-logo="https://i.imgur.com/5vJ0aXH.png" group-title="Colombia - Verificado",CNC Pereira (720p)
 https://cloudvideo.servers10.com:8081/latinchaneltv/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="RCNHD2.co@SD" tvg-logo="https://i.imgur.com/SrMPTfc.png" group-title="Colombia - Verificado",RCN HD2 (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=16567}
+#EXTINF:-1 tvg-id="RCNHD2.co@SD" tvg-logo="https://i.imgur.com/SrMPTfc.png" group-title="Colombia - Verificado",RCN HD2 (1080p)
 http://181.78.14.26:4000/play/a07m/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="Momento24.co@SD" tvg-logo="https://i.imgur.com/kLy6w9e.jpeg" group-title="Colombia - Verificado",Momento24; PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=12062}
+#EXTINF:-1 tvg-id="Momento24.co@SD" tvg-logo="https://i.imgur.com/kLy6w9e.jpeg" group-title="Colombia - Verificado",Momento24
 https://backupmaxmedia.hvmultiplay.com/hls/stream2/momento24.m3u8
 
-@{value=#EXTINF:-1 tvg-id="RCNMas.co@SD" tvg-logo="https://i.imgur.com/MJzuRAN.png" group-title="Colombia - Verificado",RCN Mas (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=16569}
+#EXTINF:-1 tvg-id="RCNMas.co@SD" tvg-logo="https://i.imgur.com/MJzuRAN.png" group-title="Colombia - Verificado",RCN Mas (1080p)
 http://45.224.96.220:18000/play/a098/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="ParrandaVallenata.co@SD" tvg-logo="https://i.imgur.com/BzBX7Qx.jpeg" group-title="Colombia - Verificado",Parranda Vallenata (720p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=14354}
+#EXTINF:-1 tvg-id="ParrandaVallenata.co@SD" tvg-logo="https://i.imgur.com/BzBX7Qx.jpeg" group-title="Colombia - Verificado",Parranda Vallenata (720p)
 https://backupmaxmedia.hvmultiplay.com/hls/stream3/parrandavallenata.m3u8
 
-@{value=#EXTINF:-1 tvg-id="MCITelevision.co@SD" tvg-logo="https://pbs.twimg.com/profile_images/1836009952420274177/FfYonU6r_400x400.jpg" group-title="Colombia - Verificado",MCI Television (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=11586}
+#EXTINF:-1 tvg-id="MCITelevision.co@SD" tvg-logo="https://pbs.twimg.com/profile_images/1836009952420274177/FfYonU6r_400x400.jpg" group-title="Colombia - Verificado",MCI Television (1080p)
 https://video.ejeserver.com/live/mcitelevision.m3u8
 
-@{value=#EXTINF:-1 tvg-id="RadiolaTV.co@SD" tvg-logo="https://i.imgur.com/3AXjotA.jpg" group-title="Colombia - Verificado",Radiola TV (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=16321}
+#EXTINF:-1 tvg-id="RadiolaTV.co@SD" tvg-logo="https://i.imgur.com/3AXjotA.jpg" group-title="Colombia - Verificado",Radiola TV (1080p)
 http://158.172.217.18:8000/play/a01k/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="OasisTV.co@SD" tvg-logo="https://i.imgur.com/VKYzFpZ.png" group-title="Colombia - Verificado",Oasis TV (Colombia) (720p) [Not 24/7]; PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=13774}
+#EXTINF:-1 tvg-id="OasisTV.co@SD" tvg-logo="https://i.imgur.com/VKYzFpZ.png" group-title="Colombia - Verificado",Oasis TV (Colombia) (720p) [Not 24/7]
 https://5e85d90130e77.streamlock.net/6020/6020/playlist.m3u8
 
-@{value=#EXTINF:-1 tvg-id="RumbaTV.co@SD" tvg-logo="https://i.imgur.com/WtVpWwI.png" group-title="Colombia - Verificado",Rumba TV (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=17386}
+#EXTINF:-1 tvg-id="RumbaTV.co@SD" tvg-logo="https://i.imgur.com/WtVpWwI.png" group-title="Colombia - Verificado",Rumba TV (1080p)
 http://38.134.250.110:8000/play/a01p/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="SenalColombia.co@SD" tvg-logo="https://i.imgur.com/Y9x16vl.png" group-title="Colombia - Verificado",Senal Colombia (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=17894}
+#EXTINF:-1 tvg-id="SenalColombia.co@SD" tvg-logo="https://i.imgur.com/Y9x16vl.png" group-title="Colombia - Verificado",Senal Colombia (1080p)
 http://138.121.15.230:9002/SENAL-COLOMBIA/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="RedPlus.co@SD" tvg-logo="https://i.imgur.com/kuqkTMC.png" group-title="Colombia - Verificado",Red+ (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=16695}
+#EXTINF:-1 tvg-id="RedPlus.co@SD" tvg-logo="https://i.imgur.com/kuqkTMC.png" group-title="Colombia - Verificado",Red+ (1080p)
 https://inforedvos.lcdn.claro.net.co/Content/HLS_HLS_DIR/Live/channel(REDMASHDWEB)/master.m3u8
 
-@{value=#EXTINF:-1 tvg-id="SalsaGordaTelevision.co@SD" tvg-logo="https://i.imgur.com/3IhYd7G.jpg" group-title="Colombia - Verificado",Salsa Gorda Television (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=17591}
+#EXTINF:-1 tvg-id="SalsaGordaTelevision.co@SD" tvg-logo="https://i.imgur.com/3IhYd7G.jpg" group-title="Colombia - Verificado",Salsa Gorda Television (1080p)
 https://stmv1.voxtvhd.com.br/salsagorda/salsagorda/playlist.m3u8
 
-@{value=#EXTINF:-1 tvg-id="RCNNovelas.co@SD" tvg-logo="https://i.imgur.com/9wxdWNQ.png" group-title="Colombia - Verificado",RCN Novelas (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=16571}
+#EXTINF:-1 tvg-id="RCNNovelas.co@SD" tvg-logo="https://i.imgur.com/9wxdWNQ.png" group-title="Colombia - Verificado",RCN Novelas (1080p)
 https://cdnlive.klicgo.net/rcnnovelas/live/playlist.m3u8
 
-@{value=#EXTINF:-1 tvg-id="Teleantioquia.co@SD" tvg-logo="https://i.imgur.com/6WMV2Az.png" group-title="Colombia - Verificado",Teleantioquia (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=19727}
+#EXTINF:-1 tvg-id="Teleantioquia.co@SD" tvg-logo="https://i.imgur.com/6WMV2Az.png" group-title="Colombia - Verificado",Teleantioquia (1080p)
 http://138.121.15.230:9002/TELEANTIOQUIA/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="SupermusicaTV.co@SD" tvg-logo="https://i.imgur.com/MiVs42N.jpeg" group-title="Colombia - Verificado",Supermusica TV (720p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=19242}
+#EXTINF:-1 tvg-id="SupermusicaTV.co@SD" tvg-logo="https://i.imgur.com/MiVs42N.jpeg" group-title="Colombia - Verificado",Supermusica TV (720p)
 https://backupmaxmedia.hvmultiplay.com/hls/stream4/supermusica.m3u8
 
-@{value=#EXTINF:-1 tvg-id="NSTV.co@SD" tvg-logo="https://i.imgur.com/ES6xFAv.png" group-title="Colombia - Verificado",NSTV (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=13612}
+#EXTINF:-1 tvg-id="NSTV.co@SD" tvg-logo="https://i.imgur.com/ES6xFAv.png" group-title="Colombia - Verificado",NSTV (1080p)
 https://sistemastr.tropicalmoonmedia.com/live/2C7CA6CECC9B8F8C3A07315FDA110936/21.m3u8
 
-@{value=#EXTINF:-1 tvg-id="Reyali.co@SD" tvg-logo="https://i.imgur.com/YmFjnsF.png" group-title="Colombia - Verificado",Reyali (614p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=16861}
+#EXTINF:-1 tvg-id="Reyali.co@SD" tvg-logo="https://i.imgur.com/YmFjnsF.png" group-title="Colombia - Verificado",Reyali (614p)
 https://eu1.servers10.com:8081/8090/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="Telecafe.co@SD" tvg-logo="https://i.imgur.com/28XmS1J.png" group-title="Colombia - Verificado",Telecafe (Colombia) (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=19747}
+#EXTINF:-1 tvg-id="Telecafe.co@SD" tvg-logo="https://i.imgur.com/28XmS1J.png" group-title="Colombia - Verificado",Telecafe (Colombia) (1080p)
 http://138.121.15.230:9002/TELECAFE/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="SantelTV.co@SD" tvg-logo="https://i.imgur.com/jmJx0jo.png" group-title="Colombia - Verificado",Santel TV; PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=17709}
+#EXTINF:-1 tvg-id="SantelTV.co@SD" tvg-logo="https://i.imgur.com/jmJx0jo.png" group-title="Colombia - Verificado",Santel TV
 https://tv3.bitstreaming.net:3540/live/santeltvlive.m3u8
 
-@{value=#EXTINF:-1 tvg-id="Noticiero90Minutos.co@SD" tvg-logo="https://i.imgur.com/ThaRRCN.png" group-title="Colombia - Verificado",Noticiero 90 Minutos (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=13486}
+#EXTINF:-1 tvg-id="Noticiero90Minutos.co@SD" tvg-logo="https://i.imgur.com/ThaRRCN.png" group-title="Colombia - Verificado",Noticiero 90 Minutos (1080p)
 https://play.cdn.enetres.net/621B146D29C541AFB1507809F038F471021/021/playlist.m3u8
 
-@{value=#EXTINF:-1 tvg-id="SoonaTV.co@SD" tvg-logo="https://i.imgur.com/Pk8zzTL.jpeg" group-title="Colombia - Verificado",Soona TV; PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=18536}
+#EXTINF:-1 tvg-id="SoonaTV.co@SD" tvg-logo="https://i.imgur.com/Pk8zzTL.jpeg" group-title="Colombia - Verificado",Soona TV
 https://vs20.live.opencaster.com/soonatv_a1a564a9/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="TeleMocoaCanal10.co@SD" tvg-logo="https://i.imgur.com/XHtpEfu.png" group-title="Colombia - Verificado",Tele Mocoa Canal 10 (720p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=19678}
+#EXTINF:-1 tvg-id="TeleMocoaCanal10.co@SD" tvg-logo="https://i.imgur.com/XHtpEfu.png" group-title="Colombia - Verificado",Tele Mocoa Canal 10 (720p)
 https://live.amelbatv.co:81/telemocoalive/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="Telecaribe.co@SD" tvg-logo="https://i.imgur.com/E35cXHt.png" group-title="Colombia - Verificado",Telecaribe (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=19757}
+#EXTINF:-1 tvg-id="Telecaribe.co@SD" tvg-logo="https://i.imgur.com/E35cXHt.png" group-title="Colombia - Verificado",Telecaribe (1080p)
 http://138.121.15.230:9002/TELECARIBE/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="NTN24.co@SD" tvg-logo="https://i.imgur.com/UoKmSAP.png" group-title="Colombia - Verificado",NTN24 (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=13643}
+#EXTINF:-1 tvg-id="NTN24.co@SD" tvg-logo="https://i.imgur.com/UoKmSAP.png" group-title="Colombia - Verificado",NTN24 (1080p)
 https://stream1.bitred.cl/ntn24/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="OrigenChannel.co@SD" tvg-logo="https://i.imgur.com/QI3b4HI.png" group-title="Colombia - Verificado",Origen Channel (1080p) [Geo-blocked]; PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=14124}
+#EXTINF:-1 tvg-id="OrigenChannel.co@SD" tvg-logo="https://i.imgur.com/QI3b4HI.png" group-title="Colombia - Verificado",Origen Channel (1080p) [Geo-blocked]
 https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC022/022/playlist.m3u8
 
-@{value=#EXTINF:-1 tvg-id="Telemedellin.co@SD" tvg-logo="https://i.imgur.com/6NGOIhH.png" group-title="Colombia - Verificado",Telemedellin (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=19884}
+#EXTINF:-1 tvg-id="Telemedellin.co@SD" tvg-logo="https://i.imgur.com/6NGOIhH.png" group-title="Colombia - Verificado",Telemedellin (1080p)
 http://181.78.82.130:8000/play/a0ru/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="HuilaTV.co@SD" tvg-logo="https://i.imgur.com/hFlGHNZ.png" group-title="Colombia - Verificado",Huila TV (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=9060}
+#EXTINF:-1 tvg-id="HuilaTV.co@SD" tvg-logo="https://i.imgur.com/hFlGHNZ.png" group-title="Colombia - Verificado",Huila TV (1080p)
 https://server.asilivehd.com:3333/live/huilatvlive.m3u8
 
-@{value=#EXTINF:-1 tvg-id="Telepacifico.co@SD" tvg-logo="https://i.imgur.com/39hy97J.png" group-title="Colombia - Verificado",Telepacifico (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=19962}
+#EXTINF:-1 tvg-id="Telepacifico.co@SD" tvg-logo="https://i.imgur.com/39hy97J.png" group-title="Colombia - Verificado",Telepacifico (1080p)
 http://138.121.15.230:9002/TELEPACIFICO/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="Trece.co@SD" tvg-logo="https://i.imgur.com/jsuXXIg.png" group-title="Colombia - Verificado",Trece (Colombia) (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=20959}
+#EXTINF:-1 tvg-id="Trece.co@SD" tvg-logo="https://i.imgur.com/jsuXXIg.png" group-title="Colombia - Verificado",Trece (Colombia) (1080p)
 http://190.60.46.228:8888/play/a030/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="StreamForce360.co@Main" tvg-logo="https://streamforce360.com/wp-content/uploads/2026/06/logo-streamforce-30-20026-e1782248482848.png" group-title="Colombia - Verificado",StreamForce 360 (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=19070}
+#EXTINF:-1 tvg-id="StreamForce360.co@Main" tvg-logo="https://streamforce360.com/wp-content/uploads/2026/06/logo-streamforce-30-20026-e1782248482848.png" group-title="Colombia - Verificado",StreamForce 360 (1080p)
 https://sistemastr.tropicalmoonmedia.com/live/9E495C5FDA503D7F71037F2D2C5D3FA3/16.m3u8
 
-@{value=#EXTINF:-1 tvg-id="TeleNostalgia.co@SD" tvg-logo="https://i.imgur.com/WZeMZNy.png" group-title="Colombia - Verificado",TeleNostalgia (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=19942}
+#EXTINF:-1 tvg-id="TeleNostalgia.co@SD" tvg-logo="https://i.imgur.com/WZeMZNy.png" group-title="Colombia - Verificado",TeleNostalgia (1080p)
 http://38.134.250.110:8000/play/a01q/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="SuramTV.co@SD" tvg-logo="https://i.imgur.com/2N9LCES.png" group-title="Colombia - Verificado",Suram TV (720p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=19261}
+#EXTINF:-1 tvg-id="SuramTV.co@SD" tvg-logo="https://i.imgur.com/2N9LCES.png" group-title="Colombia - Verificado",Suram TV (720p)
 https://us.streaminghd.cl/suramtv/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="WinPlusFutbol.co@SD" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="Colombia - Verificado",Win+ Futbol (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=23629}
+#EXTINF:-1 tvg-id="WinPlusFutbol.co@SD" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="Colombia - Verificado",Win+ Futbol (1080p)
 http://190.61.42.218:9000/play/a01s/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="WinSports.co@SD" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="Colombia - Verificado",Win Sports (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=23625}
+#EXTINF:-1 tvg-id="WinSports.co@SD" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="Colombia - Verificado",Win Sports (1080p)
 http://138.121.15.230:9002/WIN-SPORT/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="Zoom.co@SD" tvg-logo="https://i.imgur.com/euy5zp6.png" group-title="Colombia - Verificado",Zoom (Colombia) (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=24080}
+#EXTINF:-1 tvg-id="Zoom.co@SD" tvg-logo="https://i.imgur.com/euy5zp6.png" group-title="Colombia - Verificado",Zoom (Colombia) (1080p)
 http://138.121.15.230:9002/ZOOM/index.m3u8
 
-@{value=#EXTINF:-1 tvg-id="NoticiasRCN.co@SD" tvg-logo="https://i.imgur.com/FMX4QCM.png" group-title="Colombia - Verificado",Noticias RCN (720p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=13484}
+#EXTINF:-1 tvg-id="NoticiasRCN.co@SD" tvg-logo="https://i.imgur.com/FMX4QCM.png" group-title="Colombia - Verificado",Noticias RCN (720p)
 https://jmp2.uk/plu-67d9b0ebc290c9499046e88f.m3u8
 
-@{value=#EXTINF:-1 tvg-id="TV3LaPlata.co@SD" tvg-logo="https://i.imgur.com/uRMq5HC.jpeg" group-title="Colombia - Verificado",TV3 La Plata (480p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=21199}
+#EXTINF:-1 tvg-id="TV3LaPlata.co@SD" tvg-logo="https://i.imgur.com/uRMq5HC.jpeg" group-title="Colombia - Verificado",TV3 La Plata (480p)
 https://live.amelbatv.co:81/teleopita/index.fmp4.m3u8
 
-@{value=#EXTINF:-1 tvg-id="TuUniversoTV.co@SD" tvg-logo="https://i.imgur.com/e6esjLZ.jpg" group-title="Colombia - Verificado",Tu Universo TV (720p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=21101}
+#EXTINF:-1 tvg-id="TuUniversoTV.co@SD" tvg-logo="https://i.imgur.com/e6esjLZ.jpg" group-title="Colombia - Verificado",Tu Universo TV (720p)
 https://5bf8041cb3fed.streamlock.net/TUUNIVERSOTV/TUUNIVERSOTV/playlist.m3u8
 
-@{value=#EXTINF:-1 tvg-id="TeveColombia.co@SD" tvg-logo="https://i.imgur.com/vPwiJTw.png" group-title="Colombia - Verificado",TeveColombia (720p) [Not 24/7]; PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=20184}
+#EXTINF:-1 tvg-id="TeveColombia.co@SD" tvg-logo="https://i.imgur.com/vPwiJTw.png" group-title="Colombia - Verificado",TeveColombia (720p) [Not 24/7]
 https://cloud6.livescast.com:3900/live/tevecolombialive.m3u8
 
-@{value=#EXTINF:-1 tvg-id="TVGolfoUraba.co@SD" tvg-logo="https://i.imgur.com/Nd5axnS.png" group-title="Colombia - Verificado",TV Golfo Uraba; PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=21597}
+#EXTINF:-1 tvg-id="TVGolfoUraba.co@SD" tvg-logo="https://i.imgur.com/Nd5axnS.png" group-title="Colombia - Verificado",TV Golfo Uraba
 https://stmv7.voxtvhd.com.br/golfo/golfo/playlist.m3u8
 
-@{value=#EXTINF:-1 tvg-id="UMCTV.co@SD" tvg-logo="https://i.imgur.com/YQUK4wO.png" group-title="Colombia - Verificado",UMC TV (720p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=22591}
+#EXTINF:-1 tvg-id="UMCTV.co@SD" tvg-logo="https://i.imgur.com/YQUK4wO.png" group-title="Colombia - Verificado",UMC TV (720p)
 https://streaming5.globalhostla.com/rtplive/unamirad/playlist.m3u8
 
-@{value=#EXTINF:-1 tvg-id="ClaroMusicaTV.co@SD" tvg-logo="https://i.imgur.com/vrSFUwv.png" group-title="Colombia - Verificado",Claro Musica TV (1080p); PSPath=C:\Users\Ryzen\AppData\Local\Temp\index.m3u; PSParentPath=C:\Users\Ryzen\AppData\Local\Temp; PSChildName=index.m3u; PSDrive=; PSProvider=; ReadCount=4907}
+#EXTINF:-1 tvg-id="ClaroMusicaTV.co@SD" tvg-logo="https://i.imgur.com/vrSFUwv.png" group-title="Colombia - Verificado",Claro Musica TV (1080p)
 http://45.171.64.30:6060/play/a010
 

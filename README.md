@@ -27,3 +27,14 @@ Los streams provienen del proyecto publico iptv-org/iptv (https://github.com/ipt
 ## Licencia
 
 CC0 / Unlicense (igual que la fuente).
+
+
+## Lista verificada (recomendada)
+
+colombia_verificado.m3u contiene solo los canales cuyo stream respondio HTTP 200/206 en la verificacion (88 canales). Es la lista mas estable para evitar canales que se quedan cargando.
+
+Los canales que devolvieron 403 (bloqueo geografico) pueden funcionar desde Colombia aunque no se verificaron desde esta ubicacion; se excluyeron de la lista verificada para evitar bloqueos. Canales con 404/timeout se excluyeron por estar caidos.
+
+## Verificacion
+
+Streams probados con curl (User-Agent de navegador, timeout 10s, redirects seguidos). Fecha: 2026-12-01.
